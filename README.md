@@ -11,21 +11,25 @@ A plugin is one JSON file that describes a source: which address to ask, and whe
 
 ## Add a plugin
 
-1. Write it as `plugins/<id>.json`, and check it:
+1. Clone Humpback beside this repository, for its checker. (uv can't fetch it straight from GitHub, because its repository uses SHA-256 objects.)
 
    ```sh
-   uvx --from "git+https://github.com/joakimkingstrom/humpback@staging#subdirectory=backend" \
-     humpback plugin check plugins/<id>.json
+   git clone --depth 1 --branch staging https://github.com/joakimkingstrom/humpback ../humpback
    ```
 
-2. Build the index again:
+2. Write your plugin as `plugins/<id>.json`, and check it:
 
    ```sh
-   uvx --from "git+https://github.com/joakimkingstrom/humpback@staging#subdirectory=backend" \
-     humpback plugin index . > index.json
+   uvx --from ../humpback/backend humpback plugin check plugins/<id>.json
    ```
 
-3. Open a pull request. Its check runs both steps again.
+3. Build the index again:
+
+   ```sh
+   uvx --from ../humpback/backend humpback plugin index . > index.json
+   ```
+
+4. Open a pull request. Its check builds the index again and compares it with yours.
 
 A plugin is listed when:
 
