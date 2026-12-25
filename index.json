@@ -1,0 +1,114 @@
+{
+  "humpback_plugin_index": 1,
+  "plugins": [
+    {
+      "id": "bandsintown",
+      "file": "plugins/bandsintown.json",
+      "sha256": "3e3b86a78e6029ecac8fabfa1d4a6f67619f52d7a293f969943dd5f957afc9ba",
+      "name": "Bandsintown",
+      "version": "1.0.0",
+      "author": "Humpback",
+      "about": "Upcoming gigs from Bandsintown, asked for each artist people follow.",
+      "kind": "gigs",
+      "by": "artist",
+      "hosts": [
+        "rest.bandsintown.com"
+      ],
+      "key": true
+    },
+    {
+      "id": "guardian-music",
+      "file": "plugins/guardian-music.json",
+      "sha256": "a27dc14fb7bd5af16593c5656818a3c23550c1e6e329530e85928c08048b30a7",
+      "name": "The Guardian (Music, Open Platform)",
+      "version": "1.0.0",
+      "author": "Humpback",
+      "about": "Music stories from the Guardian's Open Platform, with their pictures.",
+      "kind": "news",
+      "by": "all",
+      "hosts": [
+        "content.guardianapis.com"
+      ],
+      "key": true
+    },
+    {
+      "id": "lyrics-ovh",
+      "file": "plugins/lyrics-ovh.json",
+      "sha256": "372535e6117c9b1f35c1b6dc81e58b61afc6fd86da1c59e9ef72d1af41a53587",
+      "name": "Lyrics.ovh",
+      "version": "1.0.0",
+      "author": "Humpback",
+      "about": "Plain lyrics from Lyrics.ovh, for tracks LRCLIB has none for.",
+      "kind": "lyrics",
+      "by": "track",
+      "hosts": [
+        "api.lyrics.ovh"
+      ],
+      "key": false
+    },
+    {
+      "id": "musicbrainz-ratings",
+      "file": "plugins/musicbrainz-ratings.json",
+      "sha256": "d9d40cd00f50dbebe6d0511f72243bb7c2cbbc125114931a8cbf9348ef9b11fe",
+      "name": "MusicBrainz ratings",
+      "version": "1.0.0",
+      "author": "Humpback",
+      "about": "How MusicBrainz's editors rate an album, out of five.",
+      "kind": "album_rating",
+      "by": "album",
+      "hosts": [
+        "musicbrainz.org"
+      ],
+      "key": false
+    },
+    {
+      "id": "theaudiodb-biographies",
+      "file": "plugins/theaudiodb-biographies.json",
+      "sha256": "457101dbea45b958ba4a48a7c4d550d58cf72efb762a079f8a7c2d488ff5ca49",
+      "name": "TheAudioDB biographies",
+      "version": "1.0.0",
+      "author": "Humpback",
+      "about": "Artist biographies from TheAudioDB, in English.",
+      "kind": "text",
+      "by": "artist",
+      "hosts": [
+        "www.theaudiodb.com"
+      ],
+      "key": true
+    },
+    {
+      "id": "theaudiodb-covers",
+      "file": "plugins/theaudiodb-covers.json",
+      "sha256": "6d5cb6646d1f857fc00269b165dd126791412196f93e844f29bb2b40317d6b43",
+      "name": "TheAudioDB covers",
+      "version": "1.0.0",
+      "author": "Humpback",
+      "about": "Album covers from TheAudioDB, the high-quality one first.",
+      "kind": "picture",
+      "pictures": "cover",
+      "by": "album",
+      "hosts": [
+        "www.theaudiodb.com",
+        "r2.theaudiodb.com"
+      ],
+      "key": true
+    },
+    {
+      "id": "theaudiodb-headers",
+      "file": "plugins/theaudiodb-headers.json",
+      "sha256": "4536fcfef11c30bb1bd097c521d67a5022982beaedcedf0603bf17f779f0be2d",
+      "name": "TheAudioDB header pictures",
+      "version": "1.0.0",
+      "author": "Humpback",
+      "about": "Up to four wide pictures of an artist from TheAudioDB, for their header.",
+      "kind": "picture",
+      "pictures": "header",
+      "by": "artist",
+      "hosts": [
+        "www.theaudiodb.com",
+        "r2.theaudiodb.com"
+      ],
+      "key": true
+    }
+  ]
+}

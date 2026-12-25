@@ -1,0 +1,26 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      # Humpback's checker: staging until 0.5 is released (it knows every kind), then main.
+      HUMPBACK: git+https://github.com/joakimkingstrom/humpback@staging#subdirectory=backend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Every plugin is one Humpback can use, and index.json lists them as they are
+        run: |
+          uvx --from "$HUMPBACK" humpback plugin index . > built.json
+          if ! diff -u index.json built.json; then
+            echo "::error file=index.json::index.json doesn't match the plugins. Build it again: uvx --from \"$HUMPBACK\" humpback plugin index . > index.json"
+            exit 1
+          fi
