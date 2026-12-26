@@ -14,7 +14,7 @@ A plugin is one JSON file that describes a source: which address to ask, and whe
 1. Clone Humpback beside this repository, for its checker. (uv can't fetch it straight from GitHub, because its repository uses SHA-256 objects.)
 
    ```sh
-   git clone --depth 1 --branch staging https://github.com/joakimkingstrom/humpback ../humpback
+   git clone --depth 1 --branch main https://github.com/joakimkingstrom/humpback ../humpback
    ```
 
 2. Write your plugin as `plugins/<id>.json`, and check it:

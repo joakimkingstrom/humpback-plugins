@@ -14,12 +14,11 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       # Humpback's checker. uv can't fetch Humpback's repository itself (it uses SHA-256
-      # objects), so it's cloned here. Staging until 0.5 is released (it knows every kind),
-      # then main.
+      # objects), so it's cloned here.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: joakimkingstrom/humpback
-          ref: staging
+          ref: main
           path: .humpback
           persist-credentials: false
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
